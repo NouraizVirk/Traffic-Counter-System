@@ -1,0 +1,13 @@
+# Video files
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# AI Model weights
+*.pt
+*.onnx
+
+# Python cache
+__pycache__/
+*.pyc
